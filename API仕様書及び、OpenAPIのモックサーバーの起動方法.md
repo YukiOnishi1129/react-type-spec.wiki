@@ -4,10 +4,12 @@ cd tsp
 docker compose up
 ```
 
-2. 下記urlにアクセス
+2. 下記urlにアクセスするとAPIの仕様書がブラウザ上で確認できる
 ```
 http://localhost:3031/
 ```
+<img width="1523" alt="Screenshot 2025-02-20 at 0 25 56" src="https://github.com/user-attachments/assets/3c571101-619b-4200-9a01-f1b1144f872f" />
+
 
 3. 下記urlなどにアクセスすると該当するAPIのモックデータが返却される
 ```
