@@ -6,7 +6,7 @@ docker compose up
 
 2. 下記urlにアクセス
 ```
-http://localhost:3030
+http://localhost:3031/
 ```
 
 
