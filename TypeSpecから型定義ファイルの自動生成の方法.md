@@ -2,6 +2,8 @@
 
 下記ツールをPC端末にinstallしておくこと
 
+https://github.com/YukiOnishi1129/react-type-spec/wiki/%E3%83%84%E3%83%BC%E3%83%AB%E5%B0%8E%E5%85%A5
+
 
 # 概要
 
