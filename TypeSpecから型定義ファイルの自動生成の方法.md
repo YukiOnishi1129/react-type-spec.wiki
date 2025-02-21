@@ -18,7 +18,7 @@
 make gen-open-api
 ```
 
-tspファイル(https://github.com/YukiOnishi1129/react-type-spec/blob/main/tsp/main.tsp)をもとにOpen APIのyamlファイルが自動生成される
+[tspファイル](https://github.com/YukiOnishi1129/react-type-spec/blob/main/tsp/main.tsp)をもとにOpen APIのyamlファイルが自動生成される
 
 自動生成されたファイルは[こちら](https://github.com/YukiOnishi1129/react-type-spec/blob/main/tsp/tsp-output/schema/openapi.yaml)
 
@@ -32,3 +32,25 @@ make gen-front-api
 open apiのファイルを元に、フロントエンドのコードが自動生成される
 
 自動生成されたコードは[こちら](https://github.com/YukiOnishi1129/react-type-spec/tree/main/frontend/src/apis/generated)
+
+自動生成された型ファイルやAPIロジックを、既存コードに反映する
+https://github.com/YukiOnishi1129/react-type-spec/blob/main/frontend/src/apis/globalAxios.ts
+https://github.com/YukiOnishi1129/react-type-spec/blob/main/frontend/src/apis/todo.ts
+
+他にも反映しているところがあるので、サンプルコードを読み解いてください。
+
+## OpenAPIのymalファイルからバックエンド用にAPIの型定義ファイルを自動生成
+
+```
+make gen-go-api
+```
+open apiのファイルを元に、フロントエンドのコードが自動生成される
+
+自動生成されたコードは[こちら](https://github.com/YukiOnishi1129/react-type-spec/blob/main/backend/generated/api/openapi.gen.go)
+
+自動生成された型ファイルやAPIロジックを、既存コードに反映する
+https://github.com/YukiOnishi1129/react-type-spec/blob/main/backend/internal/usecase/output/todo_output.go
+https://github.com/YukiOnishi1129/react-type-spec/blob/main/backend/internal/interfaces/handler/base_handler.go#L19
+
+他にも反映しているところがあるので、サンプルコードを読み解いてください。
+
